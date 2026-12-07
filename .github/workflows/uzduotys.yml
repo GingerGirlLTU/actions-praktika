@@ -1,9 +1,8 @@
-name: Užduotys
+name: Uzduotys
 on: push
 
-jobs: 
+jobs:
   darbas:
-     runs-on: ubuntu-latest
-     steps:
-	  - run: echo "Task 1"
-
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Task 1"
