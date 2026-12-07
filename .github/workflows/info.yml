@@ -3,6 +3,6 @@ on: push
 
 jobs:
   info:
-    runs-out: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - run: whoami; pwd; ls -la
