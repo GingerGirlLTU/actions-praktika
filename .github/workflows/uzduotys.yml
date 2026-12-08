@@ -1,11 +1,20 @@
-name: Uzduotys
+name: Užduotys
 on: push
 
 jobs:
-  darbas:
+  task1:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Task 1"
-      - run: echo "Task 2:; exit 1
+  task2:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Task 2"; exit 1
+  task3:
+    runs-on: ubuntu-latest
+    steps:
       - run: echo "Task 3"
-
+  diegimas:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Įdiegta"
