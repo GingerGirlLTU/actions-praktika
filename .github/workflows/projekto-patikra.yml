@@ -1,0 +1,13 @@
+name: Projekto patikra
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Parsisiųsti repozitoriją
+        uses: actions/checkout@v6
+
+      - name: Paleisti projekto patikros testą
+        run: ./projekto-patikra-testas.sh
+        working-directory: failai
